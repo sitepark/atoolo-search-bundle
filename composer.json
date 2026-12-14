@@ -33,7 +33,7 @@
     },
     "require-dev": {
         "dealerdirect/phpcodesniffer-composer-installer": "^1.2.1",
-        "infection/infection": "^0.27.11",
+        "infection/infection": "^0.35.15",
         "overtrue/phplint": "^9.7.2",
         "phpcompatibility/php-compatibility": "^9.3.5",
         "phpdocumentor/type-resolver": "^2.0",
